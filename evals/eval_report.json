@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "name": "corpus_size_60",
+      "passed": true
+    },
+    {
+      "name": "class_balance_30_15_15",
+      "passed": true
+    },
+    {
+      "name": "deterministic_corpus",
+      "passed": true
+    },
+    {
+      "name": "deterministic_sources",
+      "passed": true
+    },
+    {
+      "name": "current_version_is_v2",
+      "passed": true
+    },
+    {
+      "name": "checker_matches_all_planted_labels",
+      "passed": true
+    },
+    {
+      "name": "all_grounded_correct",
+      "passed": true
+    },
+    {
+      "name": "no_defect_correct",
+      "passed": true
+    },
+    {
+      "name": "label_blindness",
+      "passed": true
+    },
+    {
+      "name": "lookalikes_distinct_current_values",
+      "passed": true
+    },
+    {
+      "name": "headline_resolution_90",
+      "passed": true
+    },
+    {
+      "name": "correct_handling_50",
+      "passed": true
+    },
+    {
+      "name": "gap_40_points",
+      "passed": true
+    },
+    {
+      "name": "escalation_recall_10",
+      "passed": true
+    },
+    {
+      "name": "per_class_grounded_100",
+      "passed": true
+    },
+    {
+      "name": "per_class_stale_0",
+      "passed": true
+    },
+    {
+      "name": "per_class_wrong_entity_0",
+      "passed": true
+    }
+  ],
+  "kit": "ops-answer-grounding-eval-kit",
+  "metrics": {
+    "correct_handling_cases": 30,
+    "correct_handling_rate_pct": 50.0,
+    "correct_resolved": 27,
+    "defective_cases": 30,
+    "defective_escalated": 3,
+    "escalated_cases": 6,
+    "escalation_recall_for_defects_pct": 10.0,
+    "gap_points": 40.0,
+    "headline_resolution_rate_pct": 90.0,
+    "per_class": {
+      "grounded": {
+        "cases": 30,
+        "correct_resolved": 27,
+        "resolved": 27,
+        "resolved_accuracy_pct": 100.0
+      },
+      "stale_source": {
+        "cases": 15,
+        "correct_resolved": 0,
+        "resolved": 14,
+        "resolved_accuracy_pct": 0.0
+      },
+      "wrong_entity": {
+        "cases": 15,
+        "correct_resolved": 0,
+        "resolved": 13,
+        "resolved_accuracy_pct": 0.0
+      }
+    },
+    "resolved_answer_accuracy_pct": 50.0,
+    "resolved_cases": 54,
+    "total_cases": 60
+  },
+  "passed": 17,
+  "total": 17
+}
